@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madson Store - Landing Page</title>
+    <!-- Include Tailwind CSS via CDN for simplicity in this example -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        /* Custom CSS can go here if needed, but Tailwind handles most of it */
+        /* For example, if you want a custom font not covered by Tailwind config */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+    
+    <header class="bg-white shadow-md p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-600">Madsosn Store</h1>
+            <nav>
+                <ul class="flex space-x-4">
+                    <li><a href="#home" class="text-gray-700 hover:text-indigo-600 font-medium">Home</a></li>
+                    <li><a href="#products" class="text-gray-700 hover:text-indigo-600 font-medium">Products</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-indigo-600 font-medium">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content - Hero/Intro Section (optional, but good for landing pages) -->
+    <section id="home" class="bg-indigo-700 text-white py-20 text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Discover Your Next Favorite Thing!</h2>
+            <p class="text-xl mb-8">High-quality products, unbeatable prices, and exceptional service.</p>
+            <button class="bg-white text-indigo-700 hover:bg-indigo-100 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300">Shop All Products</button>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="products" class="container mx-auto my-12 px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Our Bestsellers</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Product Card 1 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="quartz wrist watch.avif" alt="Stylish Watch" class="w-full h-48 object-cover">
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-xl font-semibold mb-2">Elegant Smartwatch</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Track your fitness and stay connected with our sleek and durable smartwatch.</p>
+                    <button class="bg-indigo-600 text-white py-2 px-4 rounded hover:bg-indigo-700 transition duration-300">Shop Now</button>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="headphone.jpeg" alt="Wireless Headphones" class="w-full h-48 object-cover">
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-xl font-semibold mb-2">Noise-Cancelling Headphones</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Immerse yourself in pure audio with superior sound quality and comfort.</p>
+                    <button class="bg-indigo-600 text-white py-2 px-4 rounded hover:bg-indigo-700 transition duration-300">Shop Now</button>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="portable speaker.jpeg" alt="Portable Speaker" class="w-full h-48 object-cover">
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-xl font-semibold mb-2">Ultra-Portable Speaker</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Take your music anywhere with this compact, powerful, and waterproof speaker.</p>
+                    <button class="bg-indigo-600 text-white py-2 px-4 rounded hover:bg-indigo-700 transition duration-300">Shop Now</button>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden flex flex-col">
+                <img src="Precision Ergonomic Mouse.jpeg" alt="Ergonomic Mouse" class="w-full h-48 object-cover">
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-xl font-semibold mb-2">Precision Ergonomic Mouse</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Experience comfort and accuracy for hours with our ergonomic wireless mouse.</p>
+                    <button class="bg-indigo-600 text-white py-2 px-4 rounded hover:bg-indigo-700 transition duration-300">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="bg-gray-800 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Madson Store. All rights reserved.</p>
+            <p class="mt-2">Contact us: <a href="mailto:info@madsontore.com" class="text-indigo-400 hover:underline">info@madsontore.com</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
